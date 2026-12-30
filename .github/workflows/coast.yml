@@ -20,7 +20,7 @@ jobs:
       - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
       - uses: zichen0116/commit-coast@1e262e40675f5d298c4a799fea32665da1287c4b # v1
         with:
-          theme: midnight
+          theme: sakura
           motion: 'true'
           output: coast.svg
       - name: Publish changed artwork
